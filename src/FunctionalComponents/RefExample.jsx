@@ -62,6 +62,7 @@ const RefExample =  () =>
         </h1>
         <br/>
         Render count: {countRenders.current}
+        <br/>
         <button onClick={()=>setTempCount(tempCount+1)}>Increment</button>
     </div>)
 }

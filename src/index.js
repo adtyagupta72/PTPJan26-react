@@ -17,6 +17,9 @@ import StudentTest from './FunctionalComponents/StudentTest';
 import UseEffectExample from './FunctionalComponents/UseEffectExample';
 import PropDrillingExample from './FunctionalComponents/PropDrillingExample';
 import RefExample from './FunctionalComponents/RefExample';
+import RefExample1 from './FunctionalComponents/RefExample1';
+import RefExample2 from './FunctionalComponents/RefExample2';
+import ReducerExample from './FunctionalComponents/ReducerExample';
 
 // {/* <App color="green" size="11" onClickEvent={ ()=>{
     //   console.log("This is the onClickEvent of App!!!")
@@ -55,5 +58,8 @@ root.render(
   // <Student/>
   // <UseEffectExample/>
   // <PropDrillingExample/>
-  <RefExample/>
+  // <RefExample/>
+  // <RefExample1/>
+  // <RefExample2/>
+  <ReducerExample/>
 );
