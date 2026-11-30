@@ -11,6 +11,12 @@ import Navigation from './RouterExample/Navigation';
 import Home from './RouterExample/Home';
 import Login from './RouterExample/Login';
 import SignUp from './RouterExample/SignUp';
+import CompA from './FunctionalComponents/CompA';
+import Student from './FunctionalComponents/Student';
+import StudentTest from './FunctionalComponents/StudentTest';
+import UseEffectExample from './FunctionalComponents/UseEffectExample';
+import PropDrillingExample from './FunctionalComponents/PropDrillingExample';
+import RefExample from './FunctionalComponents/RefExample';
 
 // {/* <App color="green" size="11" onClickEvent={ ()=>{
     //   console.log("This is the onClickEvent of App!!!")
@@ -23,14 +29,31 @@ import SignUp from './RouterExample/SignUp';
     // <Forms/>
   // </React.StrictMode>
 const root = ReactDOM.createRoot(document.getElementById('root'));
+
+const myClickFunction = () =>
+  {
+    console.log("The function is clicked from child to parent!!")
+  }
+
+const sendDataFromChild = (message) =>
+{
+  console.log("Data received in Parent: ", message)
+}
+
 root.render(
-  <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Navigation />}>
-          <Route index element={<Home />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/signup" element={<SignUp />} />
-        </Route>
-      </Routes>
-  </BrowserRouter>
+  // <BrowserRouter>
+  //     <Routes>
+  //       <Route path="/" element={<Navigation />}>
+  //         <Route index element={<Home />} />
+  //         <Route path="/login" element={<Login />} />
+  //         <Route path="/signup" element={<SignUp />} />
+  //         <Route path="/functionalComponent" element={<CompA/>}/>
+  //       </Route>
+  //     </Routes>
+  // </BrowserRouter>
+  // <CompA color="red" backgroundColor="yellow" onClick={myClickFunction} sendData={sendDataFromChild}/>
+  // <Student/>
+  // <UseEffectExample/>
+  // <PropDrillingExample/>
+  <RefExample/>
 );

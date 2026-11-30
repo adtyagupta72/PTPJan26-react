@@ -22,6 +22,9 @@ class Navigation extends React.Component
                     <li>
                         <Link to="/signup">Sign Up</Link>
                     </li>
+                    <li>
+                        <Link to="/functionalComponent">Functional Component</Link>
+                    </li>
                 </ol>
                 <Outlet/>
             </div>
