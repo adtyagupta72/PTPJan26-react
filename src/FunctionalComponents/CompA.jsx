@@ -1,6 +1,10 @@
+import useFetch from "./useFetch";
+
 const CompA = (props) => 
 {
     console.log("Props from child: ", props)
+
+    const [data] = useFetch("https://jsonplaceholder.typicode.com/todos")
     
     return (
         <div 
@@ -23,6 +27,14 @@ const CompA = (props) =>
             <input id="sendDataInput" placeholder="Send Data to Parent..."/>
             <br/>
             <button onClick={()=>props.sendData(document.getElementById("sendDataInput").value)}>Send</button>
+            <>
+                {
+                    data &&
+                        data.map((item) => {
+                            return <p key={item.id}>{item.title}</p>;
+                        })
+                }
+            </>
         </div>
     )
 }

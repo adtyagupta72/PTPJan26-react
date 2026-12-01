@@ -20,6 +20,8 @@ import RefExample from './FunctionalComponents/RefExample';
 import RefExample1 from './FunctionalComponents/RefExample1';
 import RefExample2 from './FunctionalComponents/RefExample2';
 import ReducerExample from './FunctionalComponents/ReducerExample';
+import Memoization from './FunctionalComponents/Memoization';
+import CustomHook from './FunctionalComponents/CustomHook';
 
 // {/* <App color="green" size="11" onClickEvent={ ()=>{
     //   console.log("This is the onClickEvent of App!!!")
@@ -61,5 +63,12 @@ root.render(
   // <RefExample/>
   // <RefExample1/>
   // <RefExample2/>
-  <ReducerExample/>
+  // <ReducerExample/>
+  // <Memoization/>
+  <div>
+    <CustomHook/>
+    <hr/>
+    <CompA/>
+  </div>
+  
 );

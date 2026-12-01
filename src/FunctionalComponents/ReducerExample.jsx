@@ -60,36 +60,33 @@ const ReducerExample = () =>
         <div>
             <button onClick={()=>dispatch({type: "ADD"})}>Add</button>
             {todos.map((todo) => {
-                if(todo.complete)
-                {
-                    return <div key={todo.id}>
-                        <label>
-                            <input
-                                type="checkbox"
-                                checked={todo.complete}
-                                onChange={() => handleComplete(todo)}
-                            />
-                            <s>{todo.title}</s>
-                        </label>
-                    </div>
-                }   
-                else
-                {
-                    return <div key={todo.id}>
-                        <label>
-                            <input
-                                type="checkbox"
-                                checked={todo.complete}
-                                onChange={() => handleComplete(todo)}
-                            />
-                            {todo.title}
-                        </label>
-                    </div>
-                }
-            }
-                
-                
-            )
+                    if(todo.complete)
+                    {
+                        return <div key={todo.id}>
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    checked={todo.complete}
+                                    onChange={() => handleComplete(todo)}
+                                />
+                                <s>{todo.title}</s>
+                            </label>
+                        </div>
+                    }   
+                    else
+                    {
+                        return <div key={todo.id}>
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    checked={todo.complete}
+                                    onChange={() => handleComplete(todo)}
+                                />
+                                {todo.title}
+                            </label>
+                        </div>
+                    }
+                })
             }
     </div>
     )
