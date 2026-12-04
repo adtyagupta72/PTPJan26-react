@@ -22,6 +22,9 @@ import RefExample2 from './FunctionalComponents/RefExample2';
 import ReducerExample from './FunctionalComponents/ReducerExample';
 import Memoization from './FunctionalComponents/Memoization';
 import CustomHook from './FunctionalComponents/CustomHook';
+import ReduxExample from './ReduxExample/ReduxExample';
+import { Provider } from 'react-redux';
+import {store} from './ReduxExample/store';
 
 // {/* <App color="green" size="11" onClickEvent={ ()=>{
     //   console.log("This is the onClickEvent of App!!!")
@@ -65,10 +68,12 @@ root.render(
   // <RefExample2/>
   // <ReducerExample/>
   // <Memoization/>
-  <div>
-    <CustomHook/>
-    <hr/>
-    <CompA/>
-  </div>
-  
+  // <div>
+  //   <CustomHook/>
+  //   <hr/>
+  //   <CompA/>
+  // </div>
+  <Provider store={store}>
+    <ReduxExample/>
+  </Provider>
 );
